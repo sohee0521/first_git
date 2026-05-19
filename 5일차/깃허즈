@@ -1,0 +1,9 @@
+*github desktop
+새 래포지토리 생성 -> file -> new respository
+new respository 옵션에 내용 입력
+name, description (생략가능), local path(지정경로)
+지정 후 하단 create respository 버튼 눌러 저장소 생성
+저장된 경로에 만들어진 폴더 내부에 프로젝트에 필요한 파일 생서(html, css 등) 
+코드 작업 후 기록을 남기려면 github desktop을 사용하며 커밋처리 
+커밋하고 작업이 다 끝나면 상단 fetch origin이나 push로 깃허브에 업로드
+깃허브 저장소 새로고침하여 업로드 되었는지 확인

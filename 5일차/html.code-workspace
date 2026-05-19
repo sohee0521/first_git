@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"name": "html",
+			"path": "../../html"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "web"
+	}
+}

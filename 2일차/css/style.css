@@ -1,0 +1,309 @@
+@import url(reset.css);
+@import url(common.css);
+/* css끼리 연결 */
+/* 같은 css 파일 안에 있으므로 /css 필요없음 */
+
+.box{
+    width: 300px;
+    height: 300px;
+    background-color: cadetblue;
+}
+
+header{
+    width: 100%;
+    position: fixed;
+    z-index: 10;
+    top: 0;
+    left: 0;
+    background-color: white;
+
+}
+
+.header_container{
+    display: flex;
+    align-items: center;
+}
+.header_left{
+    padding: 20px 40px;
+    background-color: #555;
+    border-bottom-right-radius: 30px;
+    width: 550px;
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+}
+
+.logo{
+    width: 200px;
+}
+
+.bar{
+    width: 80px;
+    height: 2px;
+    background-color: white;
+}
+
+.menu_btn{
+    height: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.roundsquare_text{
+    margin-left: 50px;
+    float: left;
+    font-weight: 600;
+}
+
+/* header end */
+
+.section_1{
+    height: 100vh;
+    background-size: cover;
+    background-image: url(https://meat-prod-bucket.s3.ap-northeast-2.amazonaws.com/_media/RS_HERO_WEB_20261440x711_KR.webp);
+    margin-top: 70px;
+}
+
+/* section_1 end */
+
+.section_2{
+    background-color: #fdf8f5;
+}
+
+.con_wrap_2{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.con_2{
+    width: 31.5%;
+    position: relative;
+}
+.con_2 img{
+    width: 100%;
+}
+.con_2 h3{
+    font-size: 20px;
+    text-align: center;
+    margin-top: 30px;
+    font-weight: 500;
+}
+.hover_con_2{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 452.47px;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.orange_circle{
+    width: 90%;
+    height: 90%;
+    border-radius: 50%;
+    background-color: #ff6406;
+    font-size: 20px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.con_2:hover .hover_con_2{
+    display: flex;
+}
+
+
+/* section_2 end */
+
+.section_3{
+    display: flex;
+    height: 1200px;
+}
+
+.container_3:nth-child(1){
+    padding: 150px 0;
+    width: 50%;
+}
+.con_3{
+    width: 500px;
+    margin-left: 50px;
+    text-align: center;
+}
+
+.img_wrap_3 img{
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.con_3 h3{
+    font-size: 18px;
+    font-weight: 500;
+    margin: 25px 0;
+}
+
+.con_3 p{
+    font-size: 15px;
+    color: #808080;
+}
+
+.read_more_btn{
+    position: relative;
+    width: 130px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    margin: 100px auto 0 auto;
+}
+
+.line_circle{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #ff6400;
+    border-radius: 50%;
+}
+.read_more_btn span{
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+.read_more_btn:hover{
+    background-color: #ff6400;
+}
+
+.read_more_btn:hover a{
+    color: white;
+}
+
+.read_more_btn:hover .line_circle{
+    display: none;
+}
+.container_3:nth-child(2){
+    width: 50%;
+    height: 100%;
+    background-image: url(https://meat-prod-bucket.s3.ap-northeast-2.amazonaws.com/_media/buldak_right_01.webp);
+    background-size: cover;
+    background-position: center;
+}
+/* section_3 end */
+.section_4{
+    background-color: #fdf8f5;
+    display: flex;
+    align-content: center;
+}
+
+.container_4:nth-child(1){
+    width: 35%;
+    border-top: 4px solid #f7decb;
+    padding-top: 30px;
+}
+
+.container_4:nth-child(2){
+    width: 61%;
+}
+
+.con_wrap_4{
+    display: flex;
+    justify-content: space-between;
+}
+
+.con_4{
+    width: 48%;
+    padding: 30px 0 50px 0;
+    position: relative;
+    
+}
+.progress_wrap{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 4px;
+    background-color: #f7decb;
+}
+
+.progress_wrap .bar{
+    position: absolute;
+    width: 0;
+    height: 100%;
+    background-color: #ff6400;
+    transition-duration: 0.5s;
+}
+
+.con_4:hover .bar{
+    width: 100%;
+}
+
+.con_4 h4{
+    font-size: 20px;
+    font-weight: 600;
+    color: #ff6400;
+}
+
+.con_title_4{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.con_title_4 h3{
+    font-size: 16px;
+    font-weight: 600;
+    margin: 30px 0 15px 0;
+}
+
+.view_more_btn{
+    display: flex;
+    align-items: center;
+}
+
+.view_more_btn span{
+    font-size: 14px;
+    margin-right: 5px;
+}
+
+.arrow{
+    width: 20px;
+    height: 20px;
+    border: 1px solid #808080;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    color: #808080;
+}
+
+.con_4:hover .arrow{
+    background-color: #ff6400;
+    color: white;
+    border: 1px solid transparent;
+
+}
+
+.con_4 p{
+    color: #afafaf;
+    line-height: 22px;
+
+}
+
+.section_5{
+    display: flex;
+    height: 100vh;
+    flex-wrap: wrap;
+    /* 자식의 가로 크기에 맞춰서 옆으로 정렬하다가 부모의 크기를 벗어날 땐 자동으로 아래로 정렬됨 */
+}
+
+.con_5{
+    width: 25%;
+    height: 50%;
+    background-color: #afafaf;
+}

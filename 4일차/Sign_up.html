@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>회원가입</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        a{
+            text-decoration: none;
+        }
+
+        .wrap{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        form{
+            display: flex;
+            flex-direction: column;
+            border: 1px solid black;
+            padding: 150px 50px;
+            width: 500px;
+            border-radius: 20px;
+        }
+
+        h1{
+            margin-bottom: 40px;
+        }
+
+        input{
+            all: unset;
+            /* 젤위에 */
+            height: 45px;
+            border-radius: 10px;
+            border: 1px solid grey;
+            margin-bottom: 7px;
+            padding: 0 15px;
+            box-sizing: border-box;
+        }
+
+        button{
+            all: unset;
+            height: 45px;
+            background-color: cornflowerblue;
+            color: white;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: 500;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .seper_wrap{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 40px 0;
+        }
+        .line{
+            width: 47%;
+            height: 1px;
+            background-color: #adadad;
+            margin: 0 20px ;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <form>
+
+            <h1>SIGN UP</h1> 
+
+            <input type="text" placeholder="아이디">
+            <input type="text" placeholder="이름">
+            <input type="text" placeholder="이메일">
+            <input type="text" placeholder="비밀번호">
+            <input type="text" placeholder="비밀번호 확인">
+
+
+            <button>회원가입</button>
+
+            <div class="seper_wrap">
+                <div class="line"></div>
+                <span>or</span>
+                <div class="line"></div>
+            </div>
+                <div class="signup_link">
+                    아이디가 있으신가요?
+                    <a href="Login.html">로그인</a>
+                </div>
+        </form>
+    </div>
+</body>
+</html>
